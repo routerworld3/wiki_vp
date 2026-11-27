@@ -178,3 +178,52 @@ Use the included **breakfast, lunch, and snacks on full conference days**. Check
 Uber Reserve includes a reservation fee; Lyft offers scheduled rides with upfront pricing. Advance booking is not automatically cheaper. Check the displayed cancellation terms. [Uber Help](https://help.uber.com/prs-AF/riders/article/anv%25C3%25A4nda-uber%25C2%25A0reserve?nodeId=71708d67-bbac-4dda-9d32-53c2509bdd1b\&utm_source=chatgpt.com)
 
 For a balanced trip, budget approximately **$65–120 for transportation before tips**: a $4 arrival bus, a $25–40 airport ride home, three short local rides, and free Monorail/conference shuttles. Spend those short rides on the busiest or most tiring days.
+
+**Yes—you are correct. The Deuce is the bus that runs along the Las Vegas Strip.** Let’s simplify the rest.
+
+**RTC is the bus company. Deuce, 203, and 108 are different bus routes operated by RTC. The Monorail is a separate train.**
+
+Think of each bus route as a road traveled in **both directions**. The route tells you **where it goes**; “northbound” or “southbound” tells you **which way it is going**.
+
+| Direction | Meaning on a normal map |
+|---|---|
+| **Northbound / NB** | Traveling toward the **top** |
+| **Southbound / SB** | Traveling toward the **bottom** |
+| **Eastbound / EB** | Traveling toward the **right** |
+| **Westbound / WB** | Traveling toward the **left** |
+
+**Here is what each bus means for your trip:**
+
+| Bus | What it does | How you would use it |
+|---|---|---|
+| **Deuce** | Travels **up and down the Strip** | Between places such as MGM, Venetian, and Wynn |
+| **203** | Travels **across town**, including between the Paradise/Sands area and the Strip | From your **hotel area toward Wynn/Venetian**, or back |
+| **108** | Connects the **airport with the Paradise Road area** | Between the **airport and your hotel** |
+
+The Deuce does **not** stop at Mardi Gras or at the airport terminals. [rtcws.rtcsnv.com](https://rtcws.rtcsnv.com/routepdf/deuce.pdf?utm_source=chatgpt.com)
+
+**For the Deuce, remember these examples:**
+
+- **MGM → Venetian → Wynn:** take the **northbound** Deuce.
+- **Wynn → Venetian → MGM:** take the **southbound** Deuce.
+
+Those are landmarks along the route, with other stops between them. [rtcws.rtcsnv.com](https://rtcws.rtcsnv.com/routepdf/deuce.pdf?utm_source=chatgpt.com)
+
+**For the 203, remember:**
+
+- **Hotel area → Strip:** **westbound**.
+- **Strip → hotel area:** **eastbound**.
+
+You still walk between your hotel and the bus stop, and between the destination stop and your venue. [rtcws.rtcsnv.com](https://rtcws.rtcsnv.com/routepdf/203.pdf?utm_source=chatgpt.com)
+
+**For your actual conference week, focus on just these choices:**
+
+| Where you want to go | Simplest choice |
+|---|---|
+| **Airport → hotel** | **108 northbound**, or Uber/Lyft |
+| **Hotel → airport** | **108 southbound**, or Uber/Lyft |
+| **Hotel → MGM Grand** | Walk to **LVCC Monorail station**; board the train marked **MGM Grand** |
+| **MGM Grand → hotel** | Board the train marked **SAHARA**; **get off at LVCC** |
+| **Hotel → Wynn/Encore** | Walk or take a short Uber/Lyft; use 203 only after checking its live route |
+
+The Monorail’s destination signs—**MGM Grand** and **SAHARA**—are easier to remember than north and south. For your hotel, **LVCC is the station to remember**. [www.lvmonorail.com](https://www.lvmonorail.com/route-map/?utm_source=chatgpt.com)
